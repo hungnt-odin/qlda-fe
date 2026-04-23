@@ -1,0 +1,20 @@
+{
+  "HomePage": {
+    "title": "Welcome to Next.js",
+    "getStarted": "Get started by editing",
+    "saveAndSee": "Save and see your changes instantly.",
+    "deployNow": "Deploy now",
+    "readDocs": "Read our docs",
+    "learn": "Learn",
+    "examples": "Examples",
+    "goToNextjs": "Go to nextjs.org"
+  },
+  "ThemeToggle": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  },
+  "LocaleSwitcher": {
+    "label": "Language"
+  }
+}

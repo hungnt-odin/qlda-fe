@@ -1,0 +1,20 @@
+{
+  "HomePage": {
+    "title": "Chào mừng đến với Next.js",
+    "getStarted": "Bắt đầu bằng cách chỉnh sửa",
+    "saveAndSee": "Lưu và xem thay đổi ngay lập tức.",
+    "deployNow": "Triển khai ngay",
+    "readDocs": "Đọc tài liệu",
+    "learn": "Học",
+    "examples": "Ví dụ",
+    "goToNextjs": "Truy cập nextjs.org"
+  },
+  "ThemeToggle": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "toggle": "Chuyển đổi giao diện"
+  },
+  "LocaleSwitcher": {
+    "label": "Ngôn ngữ"
+  }
+}
